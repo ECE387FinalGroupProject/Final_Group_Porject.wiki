@@ -22,8 +22,14 @@
       2. Second Module: Obstacle Avoiding 
       3. Third Module: Object Following
       4. Fourth Module: Wireless Controlling
-
-
+*  Known Issue
+      1. In the Ultrasonic sensor module, the chips on that was not very sensitive. Through the testing, the output of distance that the sensor detected was not accurate sometimes. 
+      2. In the line following module, there was a delay between the IR sensor detecting the black line and the 
+corresponding command motion of the vehicle. 
+      3. The 6 volts batteries sometimes may not supply enough power to run the vehicle smoothly. 
+*  Future Enhancement 
+      * For the line following part, the delay may be decreased by adding a Arduino DC motor controller. In this way, the Arduino will have enough time to respond and drive the motor.
+      
 *  Conclusion
 
  
