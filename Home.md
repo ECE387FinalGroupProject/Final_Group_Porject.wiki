@@ -38,4 +38,7 @@ corresponding command motion of the vehicle.
       
 *  Conclusion
 
+*  Contribution
+![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Contribution.png)
+
  
