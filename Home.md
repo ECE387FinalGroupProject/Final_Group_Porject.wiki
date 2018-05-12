@@ -50,9 +50,11 @@ corresponding command motion of the vehicle.
       
 *  Conclusion
       * Through this project, we learned a lot of knowledge and have a deeper understanding of different electrical components. Especially with group working, cooperative on writing program code and complete the separate part together. This DIY project definitely is a very helpful skill for us on later learning of embedded system. Due to limited resources,we still developed and achieve these functions all by ourself.
-
+![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/remote%20control.jpg)
+![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/car.jpg)
 *  Contribution
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Contribution.png)
+
 *  Demo Video
       * [Demo Video](https://www.youtube.com/watch?v=CWKyrE9QDNk&feature=youtu.be)
 *  Reference
