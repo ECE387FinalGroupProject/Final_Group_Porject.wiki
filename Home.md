@@ -16,6 +16,11 @@
       * IR sensor
       * Wires, breadboard, resistors, button, battery
 *  Capability
+      * The arduino smart car can drive wirelessly with another Arduino  board
+      * Obstacle avoiding
+      * Recognize the color and drive following colored line
+      * Following the object in a specific distance
+
 *  Circuit
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Circuit.png)
 *  Design
