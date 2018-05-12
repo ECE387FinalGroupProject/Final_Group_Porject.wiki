@@ -48,11 +48,11 @@ corresponding command motion of the vehicle.
 
 *  Contribution
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Contribution.png)
-[Smart Car Sample](https://drive.google.com/file/d/1zNoVOucrQk4em9gctuQxoLENw2msNNga/view?ts=5aebad6a)
 *  Demo Video
 
 *  Reference
       * “Arduino Line Follower Robot Code and Circuit Diagram.” PIC Microcontroller PICF877A ADC Tutorial Using MPLAB and XC8, circuitdigest.com/microcontroller-projects/line-follower-robot-using-arduino.
+[Smart Car Sample](https://drive.google.com/file/d/1zNoVOucrQk4em9gctuQxoLENw2msNNga/view?ts=5aebad6a)
       
 
  
