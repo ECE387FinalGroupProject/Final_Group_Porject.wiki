@@ -32,9 +32,9 @@
       3. Third Module: Object Following
       * As mentioned above, object following part could be also succeed in the second mode, accessed with obstacle avoiding. If the obstacle is in between 15 and 30 cm in front of the smart car, it will stop for 2 seconds to determine whether the obstacle is moving or not, and then it will continuing moving forward.
       4. Fourth Module: Wireless Controlling
-      **在这儿写你的xbee**
+      * In this case we apply serial transportation to send the command moving forward, going left or right. Use Xbee USB adapter to connect Xbee chip with computer and download software called XCTU. In the software, user should be able to see Xbee's settings. If you are implementing serial communication, you only need to adjust two chip at the same channel and same pin ID. Then set master chip to "coordinator" and slave chip to "end device"
       5. Switch Button
-      **在这儿讲一下switch button 还有debounce**
+      * The mode select command is in the setup part of the code, which means you have to reset before you change the mode. All three buttons have debounce for it, in case of the mechanical problem of the button.  To achieve debouce, code will detecte each buttom input twice within 50 millisecond and only execute when they both get same value.   
 
 *  Known Issue
       1. In the Ultrasonic sensor module, the chips on that was not very sensitive. Through the testing, the output of distance that the sensor detected was not accurate sometimes. 
