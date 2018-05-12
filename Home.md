@@ -45,5 +45,8 @@ corresponding command motion of the vehicle.
 
 *  Contribution
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Contribution.png)
+*  Reference
+      * “Arduino Line Follower Robot Code and Circuit Diagram.” PIC Microcontroller PICF877A ADC Tutorial Using MPLAB and XC8, circuitdigest.com/microcontroller-projects/line-follower-robot-using-arduino.
+      
 
  
