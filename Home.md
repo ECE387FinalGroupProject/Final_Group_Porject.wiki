@@ -48,6 +48,7 @@ corresponding command motion of the vehicle.
 
 *  Contribution
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/Contribution.png)
+[Smart Car Sample](https://drive.google.com/file/d/1zNoVOucrQk4em9gctuQxoLENw2msNNga/view?ts=5aebad6a)
 *  Demo Video
 
 *  Reference
