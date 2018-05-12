@@ -32,6 +32,9 @@
       3. Third Module: Object Following
       * As mentioned above, object following part could be also succeed in the second mode, accessed with obstacle avoiding. If the obstacle is in between 15 and 30 cm in front of the smart car, it will stop for 2 seconds to determine whether the obstacle is moving or not, and then it will continuing moving forward.
       4. Fourth Module: Wireless Controlling
+      **在这儿写你的xbee**
+      5. Switch Button
+      **在这儿讲一下switch button 还有debounce**
 
 *  Known Issue
       1. In the Ultrasonic sensor module, the chips on that was not very sensitive. Through the testing, the output of distance that the sensor detected was not accurate sometimes. 
