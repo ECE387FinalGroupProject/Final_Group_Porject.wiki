@@ -38,8 +38,6 @@ xbee sender
 
 ![](https://github.com/ECE387FinalGroupProject/Final_Group_Porject/blob/master/receiver1.png)
 xbee receiver
-
-
       5. Switch Button
       * The mode select command is in the setup part of the code, which means you have to reset before you change the mode. All three buttons have debounce for it, in case of the mechanical problem of the button.  To achieve debouce, code will detecte each buttom input twice within 50 millisecond and only execute when they both get same value.   
 
